@@ -1,4 +1,4 @@
-# 周子涵 · Zihan Zhou（LemonZZH）
+# 粥粥（LemonZZH）
 
 **AI 全栈工程师 / AI 应用开发 · 深圳（可立即到岗）**
 
