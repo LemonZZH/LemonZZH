@@ -34,7 +34,7 @@
 
 | RenoFlow · Three.js 3D 空间施工沙盘 | Office-Agent · 实时 ReAct 聊天室与工作台 |
 | :---: | :---: |
-| <a href="https://github.com/LemonZZH/renoflow"><img src="https://raw.githubusercontent.com/LemonZZH/renoflow/main/docs/assets/staff-3d-spatial-twin.png" alt="RenoFlow 3D Spatial Twin" width="420" /></a> | <a href="https://github.com/LemonZZH/Office-Agent"><img src="https://raw.githubusercontent.com/LemonZZH/Office-Agent/main/docs/previews/studio/studio-chat-live.jpg" alt="Office-Agent Chatroom Studio" width="420" /></a> |
+| <a href="https://github.com/LemonZZH/renoflow"><img src="./assets/renoflow-3d.png" alt="RenoFlow 3D Spatial Twin" width="420" /></a> | <a href="https://github.com/LemonZZH/Office-Agent"><img src="./assets/office-agent-studio.jpg" alt="Office-Agent Chatroom Studio" width="420" /></a> |
 
 ---
 
